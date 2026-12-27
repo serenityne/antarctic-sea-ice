@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.aux.xml
+*.qgs~
+*_attachments.zip
+.DS_Store
