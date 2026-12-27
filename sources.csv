@@ -1,0 +1,13 @@
+file,url,sha256
+data/20230115.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/jan/Antarctic/asi-AMSR2-s6250-20230115-v5.4.tif,17651cf7f5717709fc6e2100be8befcdf02982077bb054b52df1aeaab2d046c7
+data/20230215.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/feb/Antarctic/asi-AMSR2-s6250-20230215-v5.4.tif,cf9b42bba13a3b904832f5f58c45eb929d1b577d74bfb2834079e378c6d6c1f3
+data/20230315.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/mar/Antarctic/asi-AMSR2-s6250-20230315-v5.4.tif,c30966624e7162a3f839ca1b4aec41c8c501504e5e3b5517f32f7e7f452f4864
+data/20230415.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/apr/Antarctic/asi-AMSR2-s6250-20230415-v5.4.tif,0a4d92083da46cdd985eca76fb90bba4f5648569f8add0fbe097833cf35bff02
+data/20230515.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/may/Antarctic/asi-AMSR2-s6250-20230515-v5.4.tif,35e474a2c60be141ad14fecda2345dc8f6922986396df3233c2634bc6b15d408
+data/20230615.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/jun/Antarctic/asi-AMSR2-s6250-20230615-v5.4.tif,c58fe77135bf4c1804e3f7d9f0c94d67020ae6702a1b78e5048b780b78894fae
+data/20230715.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/jul/Antarctic/asi-AMSR2-s6250-20230715-v5.4.tif,aa14d84683e2b260a18eee2905675b76ae141586018072d3dbca5886d1f39b9a
+data/20230815.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/aug/Antarctic/asi-AMSR2-s6250-20230815-v5.4.tif,f4f5826b6f339c2a11002a935e8b392de5fedc5ca601a3ea07723664577c0477
+data/20230915.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/sep/Antarctic/asi-AMSR2-s6250-20230915-v5.4.tif,2be6517cf85d262457435cdfaabc9a5591d546aa439b626001b341d84591c2d1
+data/20231015.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/oct/Antarctic/asi-AMSR2-s6250-20231015-v5.4.tif,5d338c84f6da5552f9a8f26436d5de233e46dbda3c41d1d734681f7fab3d1690
+data/20231115.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/nov/Antarctic/asi-AMSR2-s6250-20231115-v5.4.tif,53ed9065fa82702337c2cd6176842c5943172a4d7088dfa7bd8e3b384ac66c43
+data/20231215.tif,https://data.seaice.uni-bremen.de/amsr2/asi_daygrid_swath/s6250/2023/dec/Antarctic/asi-AMSR2-s6250-20231215-v5.4.tif,2ea41760179ef964a0a80e713ba9e6a2947193c6bf6d952133424348c0dc339c
